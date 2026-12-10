@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>102 Sfide di coppia · Asia & Andrea</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="petals" aria-hidden="true"></div>
+
+<header class="hero">
+  <p class="hand">il quaderno da giocare, spuntare e ricordare</p>
+  <h1><span class="big">102</span> sfide di coppia</h1>
+  <p class="names">Asia <span class="amp">&</span> Andrea</p>
+  <div class="hero-actions">
+    <button id="jolly" class="btn">🎲 Pesca una sfida a caso</button>
+    <a href="#songs" class="btn ghost">🎵 La nostra playlist</a>
+  </div>
+</header>
+
+<section class="panel how">
+  <h2>Come si gioca</h2>
+  <ol>
+    <li>Scegliete una sfida: in ordine, a caso o con una moneta.</li>
+    <li>Fatela insieme, senza fretta e senza giudizi.</li>
+    <li>Spuntate "Fatta!", segnate la data e date da 1 a 5 stelline.</li>
+    <li>Aggiungete una foto: resta salvata nel vostro quaderno.</li>
+    <li>Ogni sfida vale 1 punto, più 1 punto per ogni stellina.</li>
+  </ol>
+  <p class="hand gold">Regola d'oro: ogni sfida si può rifare quando volete. Se una non vi va, il jolly è vostro!</p>
+</section>
+
+<section class="panel score" id="score">
+  <div class="total"><span id="totalPts">0</span><small>punti</small></div>
+  <div class="bar-wrap">
+    <div class="bar"><i id="bar"></i></div>
+    <p><b id="doneCount">0</b> di <b id="allCount">102</b> sfide completate</p>
+  </div>
+  <ul id="catScores"></ul>
+</section>
+
+<nav id="tabs" class="tabs" aria-label="Categorie"></nav>
+<main id="grid" class="grid"></main>
+
+<section class="panel songs" id="songs">
+  <h2>Le nostre canzoni</h2>
+  <p class="hand">Quelle che ci fanno pensare l'uno all'altra (sfide 4, 27, 91).</p>
+  <form id="songForm" autocomplete="off">
+    <input id="sTitle" placeholder="Titolo della canzone" required>
+    <input id="sArtist" placeholder="Artista">
+    <input id="sLink" type="url" placeholder="Link Spotify / YouTube (facoltativo)">
+    <select id="sWho"><option>Scelta da Asia</option><option>Scelta da Andrea</option><option>Di tutti e due</option></select>
+    <input id="sWhy" placeholder="Perché ci fa pensare a noi?">
+    <button class="btn" type="submit">Aggiungi canzone</button>
+  </form>
+  <ul id="songList" class="songlist"></ul>
+</section>
+
+<section class="diploma" id="diploma">
+  <div class="frame">
+    <p class="hand">Diploma</p>
+    <h2>di coppia perfetta</h2>
+    <p>Si certifica che</p>
+    <p class="names">Asia <span class="amp">&</span> Andrea</p>
+    <p>hanno completato tutte le 102 sfide<br>con coraggio, risate e tanto amore.</p>
+    <p class="final">Punteggio finale: <b id="finalPts">0</b> punti</p>
+    <div class="sign"><span>Firma di Asia</span><span id="diplomaDate"></span><span>Firma di Andrea</span></div>
+    <button class="btn noprint" onclick="window.print()">🖨️ Stampa il diploma</button>
+  </div>
+  <p class="locked" id="locked">Il diploma si sblocca completando tutte le 102 sfide. 🔒</p>
+</section>
+
+<footer><p class="hand">Fatto con amore per Asia & Andrea</p>
+  <button id="reset" class="link">Azzera tutto il quaderno</button></footer>
+
+<div id="lightbox" class="lightbox" hidden><img alt=""></div>
+<div id="toast" class="toast" hidden></div>
+<script src="script.js"></script>
+</body>
+</html>
