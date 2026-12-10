@@ -131,3 +131,5 @@ footer{text-align:center;padding:30px 16px 60px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 @media print{body{background:#fff}body>*:not(.diploma){display:none!important}.noprint{display:none}.frame{box-shadow:none}}
+[hidden]{display:none!important}
+
